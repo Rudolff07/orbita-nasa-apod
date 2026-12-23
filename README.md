@@ -15,7 +15,7 @@ npm run preview
  
 ## Ссылки
 - GitHub: https://github.com/Rudolff07/orbita-nasa-apod
-- [Figma: итоговые макеты](https://www.figma.com/design/658Y1EZPHTGWlhaWybkDCl?node-id=4-2) (публичный доступ пока не подтверждён)
+- [Figma: итоговые макеты](https://www.figma.com/design/658Y1EZPHTGWlhaWybkDCl?node-id=4-2) (публичный просмотр, без редактирования)
 - **Работающий сайт (Vercel):** https://orbita-nasa-apod.vercel.app/
 
 Проверка контраста через WebAIM: семь пар палитры соответствуют WCAG AA/AAA, минимум 7.20:1. Отчёт и снимки интерфейса в соседней папке «Материалы проверки».
