@@ -1,0 +1,74 @@
+[
+  {
+    "date": "2022-07-13",
+    "title": "Первое глубокое поле Уэбба",
+    "titleEn": "Webb’s First Deep Field",
+    "explanation": "Инфракрасное изображение далёкого скопления галактик SMACS 0723 демонстрирует возможности телескопа Джеймса Уэбба. Множество светящихся дуг — далёкие галактики, чьё изображение искажает гравитационное линзирование. Передний план содержит звёзды Млечного Пути с характерными шестью лучами.",
+    "image": "/assets/deep-field.webp",
+    "mediaType": "image",
+    "credit": "NASA, ESA, CSA, STScI, NIRCam",
+    "source": "https://science.nasa.gov/image-article/apod-2022-july-13-webbs-first-deep-field/",
+    "category": "Галактики",
+    "language": "ru"
+  },
+  {
+    "date": "2022-07-14",
+    "title": "Южная Кольцевая туманность",
+    "titleEn": "Webb’s Southern Ring Nebula",
+    "explanation": "Космический телескоп Джеймса Уэбба запечатлел планетарную туманность NGC 3132. В инфракрасном диапазоне можно различить слои газа и пыли, выброшенные звездой в конце её жизненного цикла.",
+    "image": "/assets/southern-ring.webp",
+    "mediaType": "image",
+    "credit": "NASA, ESA, CSA, STScI, NIRCam",
+    "source": "https://science.nasa.gov/image-article/apod-2022-july-14-webbs-southern-ring-nebula/",
+    "category": "Туманности",
+    "language": "ru"
+  },
+  {
+    "date": "2022-07-23",
+    "title": "Панорама посадки Аполлона-11",
+    "titleEn": "Apollo 11 Landing Panorama",
+    "explanation": "Панорама места первой высадки человека на Луне показывает поверхность Моря Спокойствия и лунный модуль. Снимки миссии позволяют увидеть окружение, в котором работали астронавты Apollo 11 в июле 1969 года.",
+    "image": "/assets/apollo-11.webp",
+    "mediaType": "image",
+    "credit": "NASA, Apollo 11",
+    "source": "https://science.nasa.gov/image-article/apod-2022-july-23-apollo-11-landing-panorama/",
+    "category": "Миссии",
+    "language": "ru"
+  },
+  {
+    "date": "2018-04-02",
+    "title": "Спутники, кольца и облака Сатурна",
+    "titleEn": "Moons, Rings, Shadows, Clouds: Saturn (Cassini)",
+    "explanation": "На снимке космического аппарата Cassini видны атмосферные полосы Сатурна, его кольца и спутники. Сложное сочетание объектов и теней раскрывает геометрию системы газового гиганта.",
+    "image": "/assets/saturn.webp",
+    "mediaType": "image",
+    "credit": "NASA / JPL-Caltech / Space Science Institute",
+    "source": "https://science.nasa.gov/image-article/apod-2018-april-2-moons-rings-shadows-clouds-saturn-cassini/",
+    "category": "Планеты",
+    "language": "ru"
+  },
+  {
+    "date": "2017-09-16",
+    "title": "Последний снимок Кассини",
+    "titleEn": "Cassini’s Final Image",
+    "explanation": "Финальный снимок аппарата Cassini запечатлел Сатурн незадолго до завершения миссии. После многолетнего исследования планеты аппарат был направлен в её атмосферу.",
+    "image": "/assets/cassini-final.webp",
+    "mediaType": "image",
+    "credit": "NASA / JPL-Caltech / Space Science Institute",
+    "source": "https://science.nasa.gov/image-article/apod-2017-september-16-cassinis-final-image/",
+    "category": "Миссии",
+    "language": "ru"
+  },
+  {
+    "date": "2015-02-08",
+    "title": "Пылевой столб туманности Киля",
+    "titleEn": "Carina Nebula Dust Pillar",
+    "explanation": "Изображение телескопа Hubble показывает массивную структуру газа и пыли в туманности Киля. Излучение звёзд формирует сложный рельеф облаков, внутри которых рождаются новые звёзды.",
+    "image": "/assets/carina-pillar.webp",
+    "mediaType": "image",
+    "credit": "NASA / ESA / Hubble SM4 ERO Team",
+    "source": "https://science.nasa.gov/image-article/apod-2015-february-8-carina-nebula-dust-pillar/",
+    "category": "Туманности",
+    "language": "ru"
+  }
+]
